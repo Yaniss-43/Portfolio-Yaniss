@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Encodage des caractères : permet d'afficher les accents -->
+  <meta charset="UTF-8">
+  <!-- Adapte l'affichage à la taille de l'écran (téléphone, ordinateur) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Yaniss Benhamdada | BTS SIO</title>
+  <!-- Lien vers la feuille de style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ET MENU ===== -->
+  <header>
+    <p class="logo">Yaniss Benhamdada</p>
+    <!-- nav : regroupe les liens du menu. data-onglet indique la section à afficher -->
+    <nav>
+      <button class="lien-menu" data-onglet="accueil">Accueil</button>
+      <button class="lien-menu" data-onglet="cv">CV</button>
+      <button class="lien-menu" data-onglet="parcours">Parcours</button>
+      <button class="lien-menu" data-onglet="experiences">Stages</button>
+      <button class="lien-menu" data-onglet="e5">E5</button>
+      <button class="lien-menu" data-onglet="e6">E6</button>
+      <button class="lien-menu" data-onglet="veille">Veille</button>
+      <button class="lien-menu" data-onglet="contact">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== ONGLET ACCUEIL (affiché au départ grâce à la classe active) ===== -->
+    <section id="accueil" class="onglet active">
+      <h1>Yaniss Benhamdada</h1>
+      <p class="sous-titre">Étudiant en BTS SIO, option SISR, NEXA Digital School</p>
+      <article class="carte">
+        <p>Étudiant en première année de BTS SIO option SISR à NEXA Digital School, je m'intéresse aux systèmes, aux réseaux et au support informatique, et je recherche une alternance pour cette année.</p>
+      <p><strong>Objectif professionnel :</strong> trouver une alternance en systèmes, réseaux ou support informatique (rythme 3 jours en entreprise / 2 jours à l'école).</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET CV ===== -->
+    <section id="cv" class="onglet">
+      <h2>Mon CV</h2>
+      <article class="carte">
+        <p>Téléchargez mon CV au format PDF :</p>
+      <!-- Déposez votre fichier cv.pdf dans le même dossier que index.html -->
+      <a class="bouton" href="cv.pdf" target="_blank">Télécharger mon CV</a>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET PARCOURS ===== -->
+    <section id="parcours" class="onglet">
+      <h2>Mon parcours académique</h2>
+      <article class="carte">
+        <h3>2026 à 2028</h3>
+        <p>BTS SIO, option SISR, NEXA Digital School</p>
+      </article>
+      <article class="carte">
+        <h3>2024 à 2026</h3>
+        <p>Baccalauréat technologique STMG (Gestion Finance), Lycée Marcel Pagnol</p>
+      </article>
+      <article class="carte">
+        <h3>2023</h3>
+        <p>Diplôme National du Brevet</p>
+      </article>
+      <article class="carte">
+        <h3>Langues</h3>
+        <p>Français (langue maternelle), Anglais (courant), Espagnol (intermédiaire), Arabe</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET STAGES ET ALTERNANCE ===== -->
+    <section id="experiences" class="onglet">
+      <h2>Stages et alternance</h2>
+      <article class="carte">
+        <p><strong>Recherche en cours :</strong> je recherche une alternance de première année dans les domaines des systèmes, des réseaux et du support informatique (3 jours en entreprise / 2 jours à l'école).</p>
+      </article>
+
+      <article class="carte">
+        <h3>Stage en établissement scolaire — Collège (2024)</h3>
+        <p><strong>Missions :</strong> gestion et classement de dossiers, participation aux tâches administratives, surveillance des élèves en permanence.</p>
+        <p><strong>Outils :</strong> outils bureautiques (Word, Excel).</p>
+        <p><strong>Compétences mobilisées :</strong> rigueur, organisation, travail en équipe.</p>
+      </article>
+
+      <article class="carte">
+        <h3>Bénévolat associatif / de quartier</h3>
+        <p><strong>Missions :</strong> participation à l'organisation d'activités et accueil de différents publics.</p>
+        <p><strong>Compétences mobilisées :</strong> travail en équipe, communication, sens du service.</p>
+      </article>
+
+      <article class="carte">
+        <h3>Projets personnels techniques</h3>
+        <p><strong>Missions :</strong> montage complet de plusieurs configurations PC (choix des composants, assemblage, câblage), installation et paramétrage de Windows (partitionnement, pilotes, mises à jour), résolution de problèmes matériels et logiciels courants.</p>
+        <p><strong>Outils :</strong> matériel PC, Windows.</p>
+        <p><strong>Compétences mobilisées :</strong> diagnostic matériel et logiciel, autonomie, esprit logique.</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET E5 ===== -->
+    <section id="e5" class="onglet">
+      <h2>Épreuve E5 : compétences du Bloc 1</h2>
+      <table>
+        <tr><th>Compétence</th><th>Réalisations (preuves)</th></tr>
+        <tr><td>Gérer le patrimoine informatique</td><td>Installation et gestion d'une machine virtuelle Ubuntu (VirtualBox)</td></tr>
+        <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td>À venir</td></tr>
+        <tr><td>Développer la présence en ligne de l'organisation</td><td>Création et mise en ligne de mon portfolio BTS SIO</td></tr>
+        <tr><td>Travailler en mode projet</td><td>À venir</td></tr>
+        <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td>Mise en place d'un environnement Linux virtualisé et TP systèmes</td></tr>
+        <tr><td>Organiser son développement professionnel</td><td>Ce portfolio, ma veille technologique</td></tr>
+      </table>
+
+      <article class="carte">
+        <h3>Réalisation 1 : Création et mise en ligne de mon portfolio BTS SIO</h3>
+        <p><strong>Contexte :</strong> travaux pratiques du Bloc 1 (épreuve E5) en 1re année de BTS SIO à NEXA Digital School.</p>
+        <p><strong>Besoin ou objectif :</strong> concevoir un site web accessible en ligne pour présenter mon parcours, mes compétences, mes réalisations et ma veille technologique devant le jury.</p>
+        <p><strong>Outils et technologies :</strong> Visual Studio Code, extension Live Server, HTML, CSS, JavaScript, GitHub Pages.</p>
+        <p><strong>Étapes réalisées :</strong> préparation du dossier de travail et du CV au format PDF, personnalisation des 8 onglets à partir du kit de démarrage, test en local avec Live Server, puis publication sur GitHub Pages.</p>
+        <p><strong>Résultat et preuves :</strong> portfolio accessible en ligne sur ordinateur et téléphone, avec 8 onglets fonctionnels et CV téléchargeable.</p>
+        <p><strong>Compétences mobilisées :</strong> Développer la présence en ligne de l'organisation ; Organiser son développement professionnel.</p>
+      </article>
+
+      <article class="carte">
+        <h3>Réalisation 2 : Administration Linux et entrées-sorties sur machine virtuelle Ubuntu</h3>
+        <p><strong>Contexte :</strong> Module 1 (Administration Linux) du BTS SIO, réalisé dans une machine virtuelle Ubuntu sous VirtualBox.</p>
+        <p><strong>Besoin ou objectif :</strong> maîtriser les commandes de base Linux, les redirections d'entrées/sorties et les appels système en langage C pour manipuler des fichiers.</p>
+        <p><strong>Outils et technologies :</strong> Oracle VirtualBox, Ubuntu Linux, terminal Bash, gcc.</p>
+        <p><strong>Étapes réalisées :</strong> utilisation des commandes de recherche (ls, grep), redirections (&gt;, &gt;&gt;, &lt;, 2&gt;, 2&gt;&gt;, /dev/null), puis écriture, compilation et test des programmes C d'ouverture, fermeture et lecture de fichiers (open, close, read).</p>
+        <p><strong>Résultat et preuves :</strong> comptes rendus de TP illustrés par des captures d'écran des commandes et de leurs résultats dans le terminal.</p>
+        <img src="images/capture-linux.png" alt="Capture du TP Linux sur VirtualBox" class="capture">
+        <p><strong>Compétences mobilisées :</strong> Gérer le patrimoine informatique ; Mettre à disposition des utilisateurs un service informatique.</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET E6 ===== -->
+    <section id="e6" class="onglet">
+      <h2>Épreuve E6 : mon option SISR</h2>
+      <article class="carte">
+        <p>L'option SISR (Solutions d'Infrastructure, Systèmes et Réseaux) forme à l'installation, l'administration et la sécurisation des équipements réseaux et des serveurs. Elle prépare aux métiers de technicien support, technicien systèmes et réseaux ou administrateur systèmes et réseaux.</p>
+      </article>
+      <article class="carte">
+        <h3>Réalisation professionnelle 1 : Mise en place et administration d'un environnement Linux virtualisé</h3>
+        <p><strong>Objectif :</strong> déployer et administrer des machines virtuelles Linux pour s'entraîner aux tâches d'administration système (gestion des fichiers, droits d'accès, utilisateurs et sécurité).</p>
+        <p><strong>Technologies :</strong> Oracle VirtualBox, Ubuntu Linux, Kali Linux, Bash.</p>
+        <p><strong>État d'avancement :</strong> en cours (semestre 1).</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET VEILLE : la liste est générée par script.js ===== -->
+    <section id="veille" class="onglet">
+      <h2>Veille technologique</h2>
+      <article class="carte">
+        <p><strong>Sujet :</strong> Les rançongiciels (ransomwares) qui ciblent les PME et entreprises en France.</p>
+      <p><strong>Outils :</strong> Google Alerts (mots-clés : <em>ransomware PME</em>, <em>rançongiciel entreprise</em>).</p>
+      </article>
+      <!-- La liste des articles est remplie automatiquement à partir du tableau articlesVeille -->
+      <div id="liste-veille"></div>
+    </section>
+
+    <!-- ===== ONGLET CONTACT ===== -->
+    <section id="contact" class="onglet">
+      <h2>Me contacter</h2>
+      <article class="carte">
+        <p>Mail professionnel : <a href="mailto:yaniss.benhamdada@edu.nexa.fr">yaniss.benhamdada@edu.nexa.fr</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Yaniss Benhamdada | BTS SIO | Portfolio</p>
+  </footer>
+
+  <!-- Le script est chargé à la fin, quand toute la page existe -->
+  <script src="script.js"></script>
+</body>
+</html>

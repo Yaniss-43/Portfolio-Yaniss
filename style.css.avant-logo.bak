@@ -1,0 +1,339 @@
+/* ===== Variables de couleurs : changez-les pour personnaliser votre site ===== */
+:root {
+  --fond-page: #0b0b0f;
+  --fond-carte: #16161d;
+  --couleur-principale: #08080b;
+  --couleur-accent: #f9a8d4;
+  --texte: #f3f4f6;
+  --texte-secondaire: #a1a1aa;
+  --bordure: #2a2a36;
+}
+
+/* ===== Réglages généraux ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--texte);
+  background: var(--fond-page);
+  line-height: 1.8;
+}
+
+/* ===== En-tête et menu ===== */
+header {
+  background: var(--couleur-principale);
+  color: white;
+  padding: 22px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--bordure);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.3em;
+  margin: 0;
+  color: var(--couleur-accent);
+}
+
+nav { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.lien-menu {
+  background: none;
+  border: none;
+  color: var(--texte);
+  font-size: 0.98em;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.lien-menu:hover,
+.lien-menu.actif {
+  background: var(--couleur-accent);
+  color: #0b0b0f;
+  font-weight: bold;
+}
+
+/* ===== Contenu ===== */
+main { max-width: 900px; margin: 0 auto; padding: 60px 30px; }
+
+/* Les onglets sont cachés par défaut... */
+.onglet { display: none; }
+/* ...sauf celui qui a la classe active (gérée par script.js) */
+.onglet.active {
+  display: block;
+  animation: apparition 0.4s ease;
+}
+
+@keyframes apparition {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 { color: white; margin-top: 0; }
+h2 {
+  border-bottom: 2px solid var(--couleur-accent);
+  padding-bottom: 12px;
+  margin-bottom: 32px;
+}
+h3 { color: var(--couleur-accent); margin-top: 0; }
+
+.sous-titre {
+  color: var(--couleur-accent);
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+a { color: var(--couleur-accent); }
+a:hover { text-decoration: underline; }
+
+.carte {
+  background: var(--fond-carte);
+  border: 1px solid var(--bordure);
+  border-left: 4px solid var(--couleur-accent);
+  border-radius: 10px;
+  padding: 28px 32px;
+  margin: 28px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--couleur-accent);
+  color: #0b0b0f;
+  font-weight: bold;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.bouton:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--fond-carte);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+th, td {
+  border: 1px solid var(--bordure);
+  padding: 14px 18px;
+  text-align: left;
+}
+
+th {
+  background: var(--couleur-principale);
+  color: var(--couleur-accent);
+}
+
+.date-article { color: var(--texte-secondaire); font-size: 0.9em; }
+
+footer {
+  text-align: center;
+  color: var(--texte-secondaire);
+  padding: 35px;
+  border-top: 1px solid var(--bordure);
+  margin-top: 80px;
+}
+
+/* ===== Affichage sur téléphone (media query) ===== */
+@media (max-width: 700px) {
+  header { flex-direction: column; gap: 10px; }
+  nav { justify-content: center; }
+  main { padding: 18px; }
+}
+
+/* ===== Captures d'écran (preuves) ===== */
+.capture {
+  max-width: 100%;
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+/* ===== Embellissements (ajoutés à la fin : ils remplacent certains réglages du dessus) ===== */
+
+/* Fond : noir avec deux halos roses très légers, qui restent fixes quand on défile */
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(249, 168, 212, 0.10), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(249, 168, 212, 0.07), transparent 45%),
+    var(--fond-page);
+  background-attachment: fixed;
+}
+
+/* En-tête légèrement transparent avec un effet de flou derrière */
+header {
+  background: rgba(8, 8, 11, 0.75);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+/* Page d'accueil : grand titre avec un dégradé blanc -> rose */
+#accueil h1 {
+  font-size: 3em;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #ffffff, var(--couleur-accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Petites étiquettes (compétences) sur la page d'accueil */
+.etiquettes { display: flex; flex-wrap: wrap; gap: 10px; margin: 25px 0; }
+.etiquette {
+  border: 1px solid var(--couleur-accent);
+  color: var(--couleur-accent);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9em;
+}
+
+/* Bulles : elles se soulèvent et brillent en rose au survol */
+.carte { transition: transform 0.25s, box-shadow 0.25s; }
+.carte:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(249, 168, 212, 0.15);
+}
+
+/* Titres de section : trait rose en dégradé, plus court */
+h2 {
+  border-bottom: none;
+  position: relative;
+  padding-bottom: 14px;
+}
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 80px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--couleur-accent), transparent);
+}
+
+/* Tableau E5 : la ligne survolée s'éclaire */
+tr:hover td { background: rgba(249, 168, 212, 0.06); }
+
+/* Bouton CV : léger agrandissement au survol */
+.bouton { transition: transform 0.2s, box-shadow 0.2s; }
+.bouton:hover {
+  transform: scale(1.04);
+  box-shadow: 0 6px 20px rgba(249, 168, 212, 0.35);
+}
+/* ===== Faux terminal (accueil) ===== */
+.terminal {
+  background: #0d0d12;
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  font-family: Consolas, "Courier New", monospace;
+  margin: 25px 0;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+.terminal-barre { background: #1c1c25; padding: 10px 14px; display: flex; gap: 7px; }
+.terminal-barre span { width: 12px; height: 12px; border-radius: 50%; background: #3a3a48; }
+.terminal-barre span:first-child { background: var(--couleur-accent); }
+.terminal p { margin: 0; padding: 6px 18px; }
+.terminal p:last-child { padding-bottom: 16px; min-height: 1.8em; }
+.invite { color: var(--couleur-accent); }
+/* Le curseur qui clignote après le texte */
+#texte-terminal::after { content: "▋"; color: var(--couleur-accent); animation: clignote 1s steps(1) infinite; }
+@keyframes clignote { 50% { opacity: 0; } }
+
+/* ===== Logos des outils (accueil) : gris par défaut, en couleur au survol ===== */
+.logos { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; margin: 20px 0 30px; }
+.logos img {
+  width: 45px;
+  height: 45px;
+  filter: grayscale(100%) brightness(1.6);
+  opacity: 0.7;
+  transition: filter 0.25s, opacity 0.25s, transform 0.25s;
+}
+.logos img:hover { filter: none; opacity: 1; transform: scale(1.15); }
+
+/* ===== Frise chronologique (parcours) ===== */
+.frise { border-left: 2px solid var(--couleur-accent); margin: 20px 0 30px 10px; padding-left: 35px; }
+.etape { position: relative; margin-bottom: 30px; }
+.etape h3 { margin-bottom: 4px; }
+.etape p { margin: 0; }
+/* Le point rose sur la ligne */
+.etape::before {
+  content: "";
+  position: absolute;
+  left: -44px;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--couleur-accent);
+  box-shadow: 0 0 10px rgba(249, 168, 212, 0.6);
+}
+
+/* ===== Badges d'avancement (E5, E6) ===== */
+.badge { display: inline-block; padding: 2px 12px; border-radius: 20px; font-size: 0.85em; font-weight: bold; }
+.badge.en-cours { background: rgba(249, 168, 212, 0.15); color: var(--couleur-accent); border: 1px solid var(--couleur-accent); }
+.badge.a-venir { background: rgba(161, 161, 170, 0.12); color: var(--texte-secondaire); border: 1px solid var(--bordure); }
+/* ===== Police moderne : Poppins (chargée dans index.html) ===== */
+body, button { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
+
+/* ===== Logo YB dans le menu ===== */
+.logo {
+  background: var(--couleur-accent);
+  color: #0b0b0f;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1em;
+  box-shadow: 0 0 15px rgba(249, 168, 212, 0.4);
+}
+
+/* ===== Les bulles et les étapes apparaissent une par une ===== */
+/* "backwards" : la bulle reste invisible pendant son délai, puis l'effet de survol fonctionne normalement */
+.onglet.active .carte,
+.onglet.active .etape { animation: apparition 0.5s ease backwards; }
+.onglet.active .carte:nth-of-type(2), .onglet.active .etape:nth-of-type(2) { animation-delay: 0.1s; }
+.onglet.active .carte:nth-of-type(3), .onglet.active .etape:nth-of-type(3) { animation-delay: 0.2s; }
+.onglet.active .carte:nth-of-type(4), .onglet.active .etape:nth-of-type(4) { animation-delay: 0.3s; }
+.onglet.active .carte:nth-of-type(5) { animation-delay: 0.4s; }
+
+/* ===== Bouton retour en haut ===== */
+#retour-haut {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: var(--couleur-accent);
+  color: #0b0b0f;
+  font-size: 1.4em;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(249, 168, 212, 0.35);
+  z-index: 20;
+  opacity: 0;            /* caché au départ */
+  pointer-events: none;  /* on ne peut pas cliquer dessus quand il est caché */
+  transition: opacity 0.3s, transform 0.2s;
+}
+#retour-haut.visible { opacity: 1; pointer-events: auto; }
+#retour-haut:hover { transform: scale(1.1); }
